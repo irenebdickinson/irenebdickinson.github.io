@@ -1,7 +1,7 @@
 # Irene Dickinson – GIS Portfolio
 
 ## About
-With a background in ecology and biology, I came to GIS because I was fascinated with the way GIS visualized ecological data. I'm now pursuing graduate work in Geographic Information Science and Technology at the University of Arizona, specializing in open source tools like Python, PostGIS, and Leaflet. I'm excited to bring a ecological perspective to spatial analysis and mapping.
+With a background in ecology and biology, I came to GIS because I was fascinated with the way GIS visualized ecological data. I'm now pursuing a masters degree in GIS at the University of Arizona, specializing in open source tools like Python, PostGIS, and Leaflet. I'm excited to bring a ecological perspective to spatial analysis and mapping.
 
 ## Projects
 Coursework from GIST 604B – Open Source GIS, University of Arizona:
