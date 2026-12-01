@@ -1,34 +1,21 @@
-# irenebdickinson-gist-604b-assignment1
-GIST 604B Assignment 1: GitHub Repository Management
-**Student:** Irene Dickinson
-Course: GIST 604B - Open Source GIS  
-Module 1: Open Source Infrastructure & Workflows  
-Assignment 1: GitHub Repository Management  
-University of Arizona  
+# Irene Dickinson – GIS Portfolio
 
-## Learning Goals
-In this assignment, I'm learning:
-- GitHub repository management and organization
-- Professional documentation with Markdown
-- Writing and running Python scripts
-- Using GitHub Codespaces as a cloud development environment
-- Practicing the Git workflow (stage → commit → push)
-- Understanding how open source projects use Issues for collaboration
+## About
+With a background in ecology and biology, I came to GIS because I was fascinated with the way GIS visualized ecological data. I'm now pursuing graduate work in Geographic Information Science and Technology at the University of Arizona, specializing in open source tools like Python, PostGIS, and Leaflet. I'm excited to bring a ecological perspective to spatial analysis and mapping.
 
-## Repository Purpose
-This repository demonstrates GitHub skills including:
-- Creating and organizing a professional project structure
-- Writing clear technical documentation
-- Executing Python code in GitHub Codespaces
-- Using Git for version control
-- Creating labeled Issues to model collaborative workflows
+## Projects
+Coursework from GIST 604B – Open Source GIS, University of Arizona:
 
-## Repository Structure
-- `docs/` - documentation
-- `scripts/` - Python scripts
+- **[Python for GIS](https://github.com/irenebdickinson/gist604b-python-fa26)** – spatial data processing with Python
+- **[Assignment 2 – title](https://github.com/irenebdickinson/gist-604b-assignment2)** – [one-line summary]
+- **[Spatial Databases with PostGIS](https://github.com/irenebdickinson/gist604b-postgis-fa26)** – spatial SQL analysis
+- **[Web GIS with Leaflet](https://irenebdickinson.github.io/gist604b-webgis-leaflet-fa26/)** – interactive web map
 
-## Usage
-To run the hello script:
-python scripts/hello.py
+## Skills
+- **GIS & Spatial Analysis:** QGIS, PostGIS, GeoPandas
+- **Programming:** Python, SQL, HTML/CSS/JavaScript
+- **Web Mapping:** Leaflet, GitHub Pages
+- **Workflow & Documentation:** Git, GitHub (Issues, Codespaces), Markdown
 
-
+## Contact
+- GitHub: [irenebdickinson](https://github.com/irenebdickinson)
