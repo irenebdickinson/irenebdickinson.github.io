@@ -7,7 +7,7 @@ With a background in ecology and biology, I came to GIS because I was fascinated
 Coursework from GIST 604B – Open Source GIS, University of Arizona:
 
 - **[Python for GIS](https://github.com/irenebdickinson/gist604b-python-fa26)** – spatial data processing with Python
-- **[Assignment 2 – title](https://github.com/irenebdickinson/gist-604b-assignment2)** – [one-line summary]
+- **[QGIS Desktop GIS](https://github.com/irenebdickinson/gist-604b-assignment2)** – Using opensource GIS programs
 - **[Spatial Databases with PostGIS](https://github.com/irenebdickinson/gist604b-postgis-fa26)** – spatial SQL analysis
 - **[Web GIS with Leaflet](https://irenebdickinson.github.io/gist604b-webgis-leaflet-fa26/)** – interactive web map
 
